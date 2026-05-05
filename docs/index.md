@@ -3,11 +3,11 @@ layout: default
 title: Privacy Policy
 ---
 
-# CARPlog Privacy Policy
+# Piscaro Privacy Policy
 
-**Last updated:** 28 March 2026
+**Last updated:** 5 May 2026
 
-Marcus Starnes ("we", "us", "our") built CARPlog as a commercial application. This Privacy Policy explains what information we collect, how we use it, and your choices regarding your data.
+Marcus Starnes ("we", "us", "our") built Piscaro as a commercial application. This Privacy Policy explains what information we collect, how we use it, and your choices regarding your data.
 
 ## Information We Collect
 
@@ -19,7 +19,7 @@ When you sign in with Apple, we receive and store:
 - Your name (if you choose to share it)
 - Your email address (if you choose to share it)
 
-Your Apple User ID is stored securely in the iOS Keychain. Your name and email are stored locally on your device. We do not transmit this information to any external server.
+Your Apple User ID is stored securely in the iOS Keychain. Your name and email are stored locally on your device and in your personal iCloud account. We do not transmit this information to any external server.
 
 ### Fishing Data
 
@@ -31,13 +31,17 @@ All fishing data you enter into the app is created and controlled by you, includ
 - Goals and equipment presets
 - Tags and fish species library entries
 
-This data is stored locally on your device. If you subscribe to CARPlog Pro, your data is also synced to your personal iCloud account via Apple's CloudKit service. Your data is stored in a private database visible only to you.
+This data is stored on your device and synced to your personal iCloud account via Apple's CloudKit service. Your data is stored in a private database visible only to you.
 
 ### Photos and Videos
 
-Photos and videos you add to sessions are stored on your device. For Pro subscribers, media files are also synced to your personal iCloud storage via Apple's iCloud Documents service. Media files count against your personal iCloud storage quota.
+Photos and videos you add to sessions are stored on your device. For Piscaro PRO subscribers, media files are also synced to your personal iCloud storage via Apple's iCloud Documents service. Media files count against your personal iCloud storage quota.
 
 Photos are compressed and resized (maximum 2048 pixels, JPEG format) before storage. Videos are stored in their original format.
+
+### Voice Dictation
+
+On Apple Watch, you can dictate observations and notes using Apple's built-in speech recognition. Audio is processed by Apple (either on-device or via Apple's speech recognition servers) and only the resulting transcribed text is stored with your session. We do not retain or transmit any audio.
 
 ### Location Data
 
@@ -69,7 +73,7 @@ The app interacts with the following third-party services:
 
 - **Apple Sign in with Apple:** Authentication only. Governed by Apple's privacy policy.
 - **Apple WeatherKit:** Weather data retrieval. Only your session location is sent to Apple.
-- **Apple CloudKit / iCloud:** Data and media sync for Pro subscribers. All data is stored in your private iCloud account.
+- **Apple CloudKit / iCloud:** Data and media sync. All data is stored in your private iCloud account.
 - **Apple StoreKit:** In-app purchase processing. Handled entirely by Apple.
 - **FormSubmit.co:** Used only when you submit a support request via the Contact Support form. Your email, subject, message, and any screenshots you attach are sent to this service to deliver the message to us.
 
@@ -77,7 +81,7 @@ The app interacts with the following third-party services:
 
 - Account credentials (Apple User ID) are stored in the iOS Keychain, which is encrypted by the device hardware.
 - All other data is stored locally on your device using Apple's SwiftData framework.
-- Pro subscribers' data is synced via Apple's CloudKit private database, which is encrypted in transit and at rest.
+- Your data is synced via Apple's CloudKit private database, which is encrypted in transit and at rest.
 - We do not operate any external servers or databases.
 
 ## Your Choices
@@ -85,16 +89,16 @@ The app interacts with the following third-party services:
 - **Sign in with Apple:** You can choose to hide your email address when signing in. Apple will provide a private relay address instead.
 - **Location:** You can deny or revoke location permissions at any time in iOS Settings. The app will function without location access, but geofencing and session location capture will be unavailable.
 - **Notifications:** You can disable notifications at any time in iOS Settings.
-- **iCloud sync:** Only Pro subscribers have data synced to iCloud. Free users' data remains entirely on-device.
-- **Data deletion:** You can delete individual sessions, venues, and goals within the app. To delete all data, you can sign out and delete the app. If you are a Pro subscriber, you can also manage your iCloud data via Settings > Apple Account > iCloud.
+- **iCloud sync:** Your fishing data syncs to your personal iCloud account by default. Photos and videos sync only for Piscaro PRO subscribers; free users' media remains on the device only.
+- **Data deletion:** You can delete individual sessions, venues, and goals within the app. To delete all data, you can sign out and delete the app. You can also manage your iCloud data via Settings > Apple Account > iCloud.
 
 ## Data Retention
 
-We retain your data only on your device and, for Pro subscribers, in your personal iCloud account. We do not maintain any copies of your data on external servers. When you delete data within the app, it is removed from your device and, if applicable, from iCloud.
+We retain your data only on your device and in your personal iCloud account. We do not maintain any copies of your data on external servers. When you delete data within the app, it is removed from your device and from iCloud.
 
 ## Children's Privacy
 
-CARPlog is not directed at children under 13. We do not knowingly collect personal information from children.
+Piscaro is not directed at children under 13. We do not knowingly collect personal information from children.
 
 ## Changes to This Policy
 
