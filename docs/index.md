@@ -1,11 +1,6 @@
----
-layout: default
-title: Privacy Policy
----
-
 # Piscaro Privacy Policy
 
-**Last updated:** 5 May 2026
+**Last updated:** 6 May 2026
 
 Marcus Starnes ("we", "us", "our") built Piscaro as a commercial application. This Privacy Policy explains what information we collect, how we use it, and your choices regarding your data.
 
@@ -35,7 +30,7 @@ This data is stored on your device and synced to your personal iCloud account vi
 
 ### Photos and Videos
 
-Photos and videos you add to sessions are stored on your device. For Piscaro PRO subscribers, media files are also synced to your personal iCloud storage via Apple's iCloud Documents service. Media files count against your personal iCloud storage quota.
+Photos and videos you add to sessions are stored on your device and synced to your personal iCloud account via Apple's CloudKit service, alongside your other fishing data. Media files count against your personal iCloud storage quota.
 
 Photos are compressed and resized (maximum 2048 pixels, JPEG format) before storage. Videos are stored in their original format.
 
@@ -89,7 +84,7 @@ The app interacts with the following third-party services:
 - **Sign in with Apple:** You can choose to hide your email address when signing in. Apple will provide a private relay address instead.
 - **Location:** You can deny or revoke location permissions at any time in iOS Settings. The app will function without location access, but geofencing and session location capture will be unavailable.
 - **Notifications:** You can disable notifications at any time in iOS Settings.
-- **iCloud sync:** Your fishing data syncs to your personal iCloud account by default. Photos and videos sync only for Piscaro PRO subscribers; free users' media remains on the device only.
+- **iCloud sync:** Your fishing data, including photos and videos, syncs to your personal iCloud account by default. You can manage or disable iCloud sync via Settings > Apple Account > iCloud.
 - **Data deletion:** You can delete individual sessions, venues, and goals within the app. To delete all data, you can sign out and delete the app. You can also manage your iCloud data via Settings > Apple Account > iCloud.
 
 ## Data Retention
