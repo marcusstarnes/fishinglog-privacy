@@ -2,7 +2,7 @@
 
 **Last updated:** 6 May 2026
 
-Marcus Starnes ("we", "us", "our") built Piscaro as a commercial application. This Privacy Policy explains what information we collect, how we use it, and your choices regarding your data.
+Piscaro ("we", "us", "our") is a commercial application. This Privacy Policy explains what information we collect, how we use it, and your choices regarding your data.
 
 ## Information We Collect
 
@@ -101,4 +101,4 @@ We may update this Privacy Policy from time to time. Any changes will be reflect
 
 ## Contact Us
 
-If you have questions about this Privacy Policy, please contact us at apple@marcusstarnes.co.uk.
+If you have questions about this Privacy Policy, please contact us at privacy@piscaro.app.
